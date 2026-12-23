@@ -1,0 +1,13 @@
+# 36 Cheap Apartments for Rent in Lilburn, GA Under $1,300
+
+> Cheap Apartments for Rent in Lilburn, GA: 36 listings, from $638. Median $1,045/mo. Prices in USD per month. Figures from active listings, without duplicates.
+
+## Key figures
+
+1. How many cheap apartments for rent in Lilburn, GA are there? 36 active listings as of December 18, 2026, without duplicates.
+2. Cheap Apartments for Rent in Lilburn, GA: 36 listings, from $638. Median $1,045/mo. Prices in USD per month. Figures from active listings, without duplicates.
+3. What is the median rent of cheap apartments for rent in Lilburn, GA? There are 36 cheap apartments for rent in Lilburn, GA today. The median rent is $1,045 per month; 8 in 10 are between $769 and $1,231. Per sq ft: $1.90.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/lilburn-ga/cheap](https://www.aptologia.com/us/rent/lilburn-ga/cheap)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
